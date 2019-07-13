@@ -27,7 +27,7 @@ response
 
 - GET
 
-- api/v1/search/cocktail?ingredient=vodca,lemon,soju&offset=0&size=14&isAlcohol=true&ingredientCount=3
+- api/v1/search/cocktail?ingredients=보드카&ingredients=레몬&offset=0&size=14&isAlcohol=true&ingredientCount=3
   - QueryString = 
     - ingredient (array)
     - offset (num) - default(0)
