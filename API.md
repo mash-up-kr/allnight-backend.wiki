@@ -29,7 +29,7 @@ response
 
 - api/v1/search/cocktail?ingredients=보드카&ingredients=레몬&offset=0&size=14&isAlcohol=true&ingredientCount=3
   - QueryString = 
-    - ingredient (array)
+    - ingredients (array)
     - offset (num) - default(0)
     - size (num) - default(14)
     - isAlcohol (bool) - default(true)
@@ -52,6 +52,30 @@ response
 ]
 ```
 
+### 정적 칵테일 리스트 검색
+
+- GET
+
+- api/v1/search/cocktail/static
+
+- 데이터는 10개 한정
+
+- Json Document
+
+```json
+response
+200
+[
+  {
+    "_id": "AWuj2MyFPXZajIsHRb7_",
+    "drinkName": "크림 드 멘체",
+    "alcoholic": "Alcoholic",
+    "drinkThumb": "https://www.thecocktaildb.com/images/media/drink/yxswtp1441253918.jpg",
+    "EnDrinkName": "Creme de Menthe"
+  },
+  ...
+]
+```
 
 
 ### 칵테일 디테일 검색
