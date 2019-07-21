@@ -42,11 +42,11 @@ response
 200
 [
   {
-    "_id": "AWuj2MyFPXZajIsHRb7_",
+    "id": "AWuj2MyFPXZajIsHRb7_",
     "drinkName": "크림 드 멘체",
     "alcoholic": "Alcoholic",
     "drinkThumb": "https://www.thecocktaildb.com/images/media/drink/yxswtp1441253918.jpg",
-    "EnDrinkName": "Creme de Menthe"
+    "enDrinkName": "Creme de Menthe"
   },
   ...
 ]
@@ -67,11 +67,11 @@ response
 200
 [
   {
-    "_id": "AWuj2MyFPXZajIsHRb7_",
+    "id": "AWuj2MyFPXZajIsHRb7_",
     "drinkName": "크림 드 멘체",
     "alcoholic": "Alcoholic",
     "drinkThumb": "https://www.thecocktaildb.com/images/media/drink/yxswtp1441253918.jpg",
-    "EnDrinkName": "Creme de Menthe"
+    "enDrinkName": "Creme de Menthe"
   },
   ...
 ]
@@ -174,7 +174,7 @@ response
 200
 [
   {
-    "_id": "AWuj2MyFPXZajIsHRb7_",
+    "id": "AWuj2MyFPXZajIsHRb7_",
     "drinkName": "크림 드 멘체",
     "alcoholic": "Alcoholic",
     "drinkThumb": "https://www.thecocktaildb.com/images/media/drink/yxswtp1441253918.jpg",
